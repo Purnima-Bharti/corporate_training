@@ -1,0 +1,116 @@
+/* ---------- Main Container ---------- */
+.legal-container {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 45px 35px;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  line-height: 1.8;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  color: #333;
+}
+
+/* ---------- Headings ---------- */
+.legal-container h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+.legal-container h3 {
+  font-size: 20px;
+  font-weight: 500;
+  margin-top: 35px;
+  margin-bottom: 12px;
+  color: #222;
+  border-left: 4px solid #007bff;
+  padding-left: 10px;
+}
+
+/* ---------- Paragraphs ---------- */
+.legal-container p {
+  font-size: 15.5px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/* ---------- Consent Box ---------- */
+.consent-box {
+  margin: 30px 0;
+  padding: 15px 20px;
+  background: #f8f9fc;
+  border: 1px solid #e2e6f0;
+  border-radius: 10px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.consent-box input {
+  accent-color: #007bff;
+  cursor: pointer;
+}
+
+.consent-box label {
+  color: #444;
+}
+
+/* ---------- Links ---------- */
+.consent-box a {
+  margin: 0 4px;
+  color: #007bff;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.consent-box a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Pay Button ---------- */
+.pay-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #007bff, #0056d2);
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pay-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 123, 255, 0.3);
+}
+
+/* ---------- Disabled Button ---------- */
+.pay-btn:disabled {
+  background: #b5b5b5;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+/* ---------- Mobile Responsive ---------- */
+@media (max-width: 768px) {
+  .legal-container {
+    margin: 30px 15px;
+    padding: 30px 20px;
+  }
+
+  .legal-container h1 {
+    font-size: 26px;
+  }
+
+  .legal-container h3 {
+    font-size: 18px;
+  }
+}

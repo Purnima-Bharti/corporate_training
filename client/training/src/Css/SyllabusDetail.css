@@ -1,0 +1,156 @@
+/* 🌟 Container */
+.syllabus-container {
+  font-family: "Poppins", sans-serif;
+  color: #1c1c1c;
+  background: linear-gradient(180deg, #f9f9ff, #ffffff);
+  padding: 40px 10%;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* 🌟 Header */
+.syllabus-container header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.syllabus-container header h1 {
+  font-size: 2.5rem;
+  color: #0b132b;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.syllabus-container header p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* 📚 Syllabus Section */
+.syllabus-section {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 40px;
+  transition: transform 0.3s ease;
+}
+
+.syllabus-section:hover {
+  transform: translateY(-3px);
+}
+
+.syllabus-section h2 {
+  color: #007bff;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.syllabus-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.syllabus-section li {
+  background: #f4f7ff;
+  margin-bottom: 12px;
+  padding: 14px 18px;
+  border-left: 5px solid #007bff;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.syllabus-section li:hover {
+  background: #e9f2ff;
+  transform: scale(1.02);
+}
+
+/* 💰 Pricing Section */
+.pricing-section {
+  text-align: center;
+  background: linear-gradient(135deg, #007bff, #4facfe);
+  /* color: white; */
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 123, 255, 0.25);
+}
+
+.pricing-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.pay-btn {
+  background: #ffffff;
+  color: #007bff;
+  border: none;
+  padding: 12px 30px;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.pay-btn:hover {
+  background: #0056b3;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+/* 📱 Footer */
+footer {
+  margin-top: 50px;
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+  padding: 15px 0;
+  border-top: 1px solid #eee;
+}
+
+/* ✨ Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .syllabus-container {
+    padding: 20px;
+  }
+
+  .syllabus-container header h1 {
+    font-size: 1.8rem;
+  }
+
+  .syllabus-container header p {
+    font-size: 1rem;
+  }
+
+  .syllabus-section {
+    padding: 20px;
+  }
+
+  .syllabus-section h2 {
+    font-size: 1.3rem;
+  }
+
+  .pricing-section {
+    padding: 25px 15px;
+  }
+
+  .pay-btn {
+    width: 100%;
+    font-size: 1rem;
+  }
+}

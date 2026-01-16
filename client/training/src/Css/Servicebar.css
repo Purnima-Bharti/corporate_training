@@ -1,0 +1,86 @@
+.services-bar {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg, #52bf64, #37b459);
+    color: #fff;
+    height: 40px;
+    overflow: hidden;
+    font-family: "Poppins", sans-serif;
+    position: relative;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Label on the left */
+.service-label {
+    background: #000;
+    color: #fff;
+    padding: 11px 94px 14px 50px;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+    z-index: 2;
+}
+
+/* Marquee area */
+.service-bar-marquee-container {
+    flex: 1;
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+}
+
+/* Scrolling content */
+.service-bar-marquee-content {
+    display: inline-flex;
+    gap: 50px;
+    animation: scroll 8s linear infinite !important;
+}
+
+/* Text inside */
+.service-bar-marquee-content span {
+    font-size: 15px;
+    font-weight: 500;
+    color: #fff;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.service-bar-marquee-content span:hover {
+    color: #ffea00;
+    transform: scale(1.05);
+}
+
+/* Animation keyframes */
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+/* 🌍 Responsive Design */
+@media (max-width: 768px) {
+    .services-bar {
+        height: 25px;
+        text-align: center;
+    }
+    
+    .service-label{
+        font-size: 9.2px;
+        padding: 12px 40px 3px 10px;
+        height: 18px;
+    }
+
+    .service-bar-marquee-content {
+        gap: 25px;
+        animation-duration: 17s;
+    }
+
+    .service-bar-marquee-content span {
+        font-size: 13px;
+    }
+}

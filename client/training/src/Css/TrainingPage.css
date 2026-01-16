@@ -1,0 +1,690 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  /* hides any horizontal overflow */
+  width: 100%;
+}
+
+.training-pge-section {
+  background: #f9fafc;
+  padding: 50px 20px;
+  text-align: center;
+  color: #222;
+}
+
+/* ========== GLOBAL STYLES ========== */
+.training-container {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+  line-height: 1.6;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+/* ========== HERO SECTION ========== */
+.training-hero {
+  position: relative;
+  height: 70vh;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  animation: fadeInDown 1.2s ease-in-out;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  max-width: 650px;
+  margin: 0 auto;
+  animation: fadeInUp 1.2s ease-in-out;
+}
+
+/* ========== WHY CHOOSE US ========== */
+.why-choose {
+  text-align: center;
+  padding: 80px 20px;
+  background: white;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: #0a2a66;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  color: #555;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.choose-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.choose-card {
+  background: #f7f9ff;
+  border-radius: 16px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+}
+
+.choose-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.choose-card img {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 15px;
+}
+
+/* ========== TRAINING SECTIONS ========== */
+.training-section {
+  padding: 80px 20px;
+  background: white;
+  text-align: center;
+}
+
+.training-fee.alt-bg {
+  background: #eef3ff;
+}
+
+#train-sec-head {
+  font-size: 2rem;
+  color: #0a2a66;
+  margin-bottom: 40px;
+}
+
+.attend-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.attend-section img {
+  width: 360px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.training-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.training-list li {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  position: relative;
+  padding-left: 24px;
+}
+
+.training-list li::before {
+  content: "✔";
+  color: #0a2a66;
+  position: absolute;
+  left: 0;
+}
+
+/* ========== TRAINING FORMAT ========== */
+.format-flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.format-flex img {
+  width: 360px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.training-format-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.training-format-list li {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  position: relative;
+  padding-left: 24px;
+}
+
+.training-format-list::before {
+  content: "✔";
+  color: #0a2a66;
+  position: absolute;
+  left: 0;
+}
+
+
+/* ========== TESTIMONIALS ========== */
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.testimonial-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+}
+
+.testimonial-card:hover {
+  transform: scale(1.03);
+}
+
+.testimonial-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* ===========================
+   CONTACT / INQUIRY SECTION
+=========================== */
+.contact-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f9fafb, #eef2ff);
+  text-align: center;
+  color: #222;
+  overflow: hidden;
+}
+
+.contact-section h2 {
+  font-size: 2rem;
+  color: #1a237e;
+  margin-bottom: 15px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: capitalize;
+}
+
+.contact-section .inquiry-flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+/* ========== IMAGE ========== */
+.inquiry-flex img {
+  width: 420px;
+  max-width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.inquiry-flex img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* ========== FORM ========== */
+.inquiry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 400px;
+  max-width: 100%;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transition: transform 0.6s ease;
+}
+
+.inquiry-form:hover {
+  transform: translateY(-5px);
+}
+
+.inquiry-form input,
+.inquiry-form textarea {
+  padding: 12px 15px;
+  border: 1.8px solid #c5cae9;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.inquiry-form input:focus,
+.inquiry-form textarea:focus {
+  border-color: #3949ab;
+  box-shadow: 0 0 8px rgba(57, 73, 171, 0.3);
+}
+
+/* ========== BUTTON ========== */
+.inquiry-form button {
+  background: #3949ab;
+  color: #fff;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.inquiry-form button:hover {
+  background: #283593;
+  transform: scale(1.05);
+}
+
+/* ========== CONTACT INFO ========== */
+.contact-info {
+  margin-top: 35px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.contact-info a {
+  color: #3949ab;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+  color: #1a237e;
+}
+
+/* ========== ANIMATIONS ========== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+  .training-hero {
+    position: relative;
+    height: 35vh;
+    overflow: hidden;
+    margin: 2% 10px 10px;
+  }
+
+  .hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(70%);
+  }
+
+  .hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    right: 0%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    padding: 0 20px;
+    width: 100%;
+  }
+
+  .hero-text h1 {
+    font-size: 1.1rem;
+    color: rgb(240, 229, 17);
+    margin-bottom: 10px;
+    animation: fadeInDown 1.2s ease-in-out;
+  }
+
+  .hero-text p {
+    font-size: 0.9rem;
+    max-width: 650px;
+    text-align: center;
+    color: rgb(209, 251, 112);
+    margin: 0 auto;
+    animation: fadeInUp 1.2s ease-in-out;
+  }
+
+
+  /* ========== WHY CHOOSE US ========== */
+  .why-choose {
+    text-align: center;
+    padding: 15px 10px;
+    background: rgb(245, 185, 243);
+    margin-top: 10%;
+  }
+
+  .section-title {
+    font-size: 1.4rem;
+    color: #0a2a66;
+    margin-bottom: 10px;
+  }
+
+  .section-subtitle {
+    color: #0d0c0c;
+    font-size: 0.9rem;
+    margin-bottom: 40px;
+  }
+
+  .choose-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    justify-items: center;
+  }
+
+  .choose-card {
+    background: #eff3fe;
+    border-radius: 16px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(243, 131, 131, 0.914);
+    transition: all 0.4s ease;
+  }
+
+  /*======== attend section======== */
+  .training-section {
+    padding: 80px 20px;
+    background: white;
+    text-align: center;
+  }
+
+  .training-section.alt-bg {
+    background: #f6f6f8;
+  }
+
+  #train-sec-head {
+    font-size: 1.6rem;
+    background: linear-gradient(45deg, #4417fa, #b324e3);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 50px 2% 20px;
+  }
+
+  .attend-section {
+    gap: 10px;
+  }
+
+  .attend-section img {
+    height: 150px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(207, 219, 247, 0.923);
+  }
+
+  .training-list {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    color: #173e86;
+  }
+
+  .training-list li {
+    margin: 8px 0;
+    font-size: 0.95rem;
+    position: relative;
+    padding-left: 24px;
+  }
+
+  .training-list li::before {
+    content: "✔";
+    color: #eb1431;
+    position: absolute;
+    left: 0;
+  }
+
+  /* ========== TRAINING FORMAT ========== */
+  .training-pge-section {
+    background: #f3f3f5;
+    padding: 0px 10px;
+    margin: 0 2% 20px;
+  }
+
+  #training-pge-section-head {
+    background: linear-gradient(90deg, #5329fc, #c93cf8);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .format-flex {
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .format-flex img {
+    height: 150px;
+    width: 100%;
+    border-radius: 12px;
+  }
+
+  #training-format-list {
+    list-style: none;
+    text-align: left;
+    color: #1d3b87;
+    margin: 0;
+    padding: 0;
+  }
+
+  #training-format-list li {
+    font-size: 0.92rem;
+    position: relative;
+    padding-left: 24px;
+    letter-spacing: 0.2px;
+  }
+
+  #training-format-list li::before {
+    content: "✔";
+    color: #e6222f;
+    position: absolute;
+    left: 0;
+  }
+
+  .training-fee.alt-bg {
+    margin: 8px;
+    background: #d6fc98;
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  /* ========== TESTIMONIALS ========== */
+  .testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 15px;
+  }
+
+  .testimonial-card {
+    background: #e2e0f5;
+    border-radius: 16px;
+    padding: 15px;
+    box-shadow: 0 4px 1px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+  }
+
+  .testimonial-card:hover {
+    transform: scale(1.03);
+  }
+
+  .testimonial-card img {
+    width: 40%;
+    height: 40%;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 0px;
+  }
+
+  .testimonial-card h2 {
+    color: rgb(149, 77, 237);
+    font-size: 0.95rem;
+  }
+
+  .testimonial-card p {
+    color: rgb(8, 8, 8);
+    font-size: 0.95rem;
+  }
+
+  .training-testimonial {
+    background: #f9fafc;
+    padding: 30px 20px;
+    text-align: center;
+    color: #239de9;
+  }
+
+  /* ========== CTA SECTION ========== */
+  .cta-section {
+    text-align: center;
+    padding: 40px 10px;
+    background: linear-gradient(120deg, #7bcbf7, #0656cd);
+    margin-top: 20px;
+  }
+
+  .cta-section h2 {
+    color: yellow;
+    margin-top: 0;
+    font-size: 1.3rem;
+  }
+
+  .cta-section p {
+    color: rgb(241, 241, 237);
+    margin-top: 0;
+    font-size: 0.9rem;
+  }
+
+  .cta-btn {
+    margin-top: 15px;
+    padding: 8px 20px;
+    font-size: 0.84rem;
+  }
+
+  /* ========== INQUIRY SECTION ========== */
+  .contact-section {
+    text-align: center;
+    padding: 0;
+    margin-top: 20px;
+    background: white;
+  }
+
+  .contact-section h2 {
+    font-size: 1.4rem;
+    color: #dc23e9;
+    margin-bottom: 0;
+  }
+
+  .inquiry-flex {
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+  }
+
+  .inquiry-flex img {
+    width: 320px;
+    border-radius: 12px;
+  }
+
+  .inquiry-form {
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    padding: 0 25px;
+  }
+
+  .inquiry-form input,
+  .inquiry-form textarea {
+    padding: 12px 10px;
+    width: 80vw;
+    border: 1px solid #757bfb;
+    border-radius: 20px;
+    outline: none;
+    transition: border 0.3s ease;
+  }
+
+  .inquiry-form input:focus,
+  .inquiry-form textarea:focus {
+    border-color: #cc38d9;
+    box-shadow: 2px 2px 0px #cc38d9;
+  }
+
+  .inquiry-form button {
+    background: #3ecb68;
+    margin-top: 12px;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    width: 100%;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .inquiry-form button:hover {
+    background: #3b82f6;
+  }
+
+  .contact-info a {
+    color: #4069b4;
+    text-decoration: none;
+  }
+
+}

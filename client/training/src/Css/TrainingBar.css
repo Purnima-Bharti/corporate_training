@@ -1,0 +1,86 @@
+.training-bar {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg, #005f73, #0a9396);
+    color: #fff;
+    height: 40px;
+    overflow: hidden;
+    font-family: "Poppins", sans-serif;
+    position: relative;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Label on left */
+.training-label {
+    background: #000;
+    color: #fff;
+    padding: 8px 50px 14px 50px;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+    z-index: 2;
+}
+
+/* Container for scroll text */
+.train-bar-marquee-container {
+    flex: 1;
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+}
+
+/* Scrolling animation */
+.train-bar-marquee-content {
+    display: inline-flex;
+    gap: 60px;
+    animation: scroll 15s linear infinite;
+}
+
+/* Text styles */
+.train-bar-marquee-content span {
+    font-size: 15px;
+    font-weight: 500;
+    color: #ffffff;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.train-bar-marquee-content span:hover {
+    color: #ffea00;
+    transform: scale(1.05);
+}
+
+/* Animation keyframes */
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* 🌍 Responsive Design */
+@media (max-width: 768px) {
+    .training-bar {
+        height: 32px;
+        text-align: center;
+    }
+
+    .training-label{
+        padding: 10px 10px 0 6px;
+        font-size: 9.2px;
+        height: 20px;
+    }
+
+    .train-bar-marquee-content {
+        gap: 25px;
+        animation-duration: 17s;
+    }
+
+    .train-bar-marquee-content span {
+        font-size: 11px;
+    }
+}

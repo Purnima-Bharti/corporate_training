@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/static/css/main.86c9f3d4.css",
+    "main.js": "/static/js/main.7ec49c09.js",
+    "static/media/trainingpageimg.png": "/static/media/trainingpageimg.11fdef19d4bf3b639bd8.png",
+    "static/media/imgs2.jpg": "/static/media/imgs2.72d122d2a56f7dd5b58f.jpg",
+    "static/media/imgs5.jpg": "/static/media/imgs5.abf06f2df2744881866f.jpg",
+    "static/media/imgs3.jpg": "/static/media/imgs3.cad5058ddc03d801c2d3.jpg",
+    "static/media/imgs4.jpg": "/static/media/imgs4.1bc0d01942cbb77b467c.jpg",
+    "static/media/imgs6.jpg": "/static/media/imgs6.e6baa3c1bddd69f33599.jpg",
+    "static/media/imgs1.jpg": "/static/media/imgs1.fff7588a983572dee6e0.jpg",
+    "static/media/instructor.jpg": "/static/media/instructor.e26ea402db306d37990b.jpg",
+    "index.html": "/index.html",
+    "static/media/slick.svg": "/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/static/media/slick.295183786cd8a1389865.woff",
+    "main.86c9f3d4.css.map": "/static/css/main.86c9f3d4.css.map",
+    "main.7ec49c09.js.map": "/static/js/main.7ec49c09.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.86c9f3d4.css",
+    "static/js/main.7ec49c09.js"
+  ]
+}

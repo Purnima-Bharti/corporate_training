@@ -1,0 +1,64 @@
+/* 🌟 Footer Base Styling */
+footer {
+  background: linear-gradient(135deg, #0b132b, #1c2541, #3a506b);
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 10px;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.25);
+  z-index: 10;
+}
+
+/* ✨ Text Styling */
+footer p {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  position: relative;
+  z-index: 2;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* 💫 Hover Effect on Text */
+footer p:hover {
+  color: #ffdd57;
+  transform: scale(1.05);
+}
+
+/* 🌈 Animated Gradient Overlay */
+footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(255, 255, 255, 0.1), transparent, rgba(255, 255, 255, 0.1));
+  animation: moveGradient 6s linear infinite;
+  z-index: 1;
+  opacity: 0.3;
+}
+
+/* ⚙️ Gradient Movement Animation */
+@keyframes moveGradient {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(50%);
+  }
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+  footer {
+    padding: 15px 5px;
+  }
+
+  footer p {
+    font-size: 0.9rem;
+  }
+}

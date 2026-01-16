@@ -1,0 +1,226 @@
+/* ---------- Overall Container ---------- */
+.services-container {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+  background-color: #fafafa;
+  padding: 0;
+  margin: 0;
+}
+
+/* ---------- Hero Section ---------- */
+.hero-section {
+  text-align: center;
+  background: linear-gradient(135deg, #f5f7fa, #d9e4f5);
+  padding: 40px 20px;
+  position: relative;
+}
+
+.hero-section h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+  max-width: 750px;
+  margin: 0 auto 25px auto;
+  color: #842323;
+  line-height: 1.6;
+}
+
+.hero-section img {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 15px;
+  margin-top: 25px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
+/* ---------- Services Grid ---------- */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 60px 5%;
+  justify-content: center;
+}
+
+#service-head {
+  text-align: center;
+  margin: 20px auto;
+  color: #f0f2f4;
+  background: linear-gradient(135deg, #9e07cc, #40b0ed);
+  width: 65%;
+  font-size: 1.6rem;
+  padding: 10px 0;
+  border-radius: 10px;
+}
+
+/* ---------- Service Card ---------- */
+.service-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 10px 6px 10px rgba(212, 211, 211, 0.8);
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.service-card img {
+  width: 90%;
+  height: 230px;
+  object-fit: cover;
+  margin-top: 10px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.service-card:hover img {
+  transform: scale(1.05);
+}
+
+.service-content {
+  padding: 20px 18px 30px;
+}
+
+.service-content h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.service-content h3 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.service-content p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 18px;
+}
+
+/* ---------- CTA Button ---------- */
+.cta-btn {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  border: none;
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  transform: scale(1.07);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  background-color: #f1f1f1;
+  text-align: center;
+  padding: 18px 10px;
+  color: #666;
+  font-size: 0.9rem;
+  margin-top: 50px;
+  border-top: 1px solid #ddd;
+}
+
+#instructorimg {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+/* Medium screens (tablets) */
+@media (max-width: 900px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+
+  .hero-section p {
+    font-size: 1rem;
+    padding: 0 15px;
+  }
+
+  .services-grid {
+    padding: 40px 5%;
+  }
+}
+
+/* Small screens (mobiles) */
+@media (max-width: 600px) {
+  .hero-section {
+    padding: 25px 10px;
+  }
+
+  .hero-section h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero-section p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    max-width: 100%;
+    margin: 10px 0 20px 0;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px 5%;
+  }
+
+  #service-head {
+    width: 95%;
+    font-size: 1.3rem;
+    padding: 8px 0;
+    margin: 15px auto;
+  }
+
+  .service-card {
+    border-radius: 10px;
+    /* height: 90%; */
+  }
+
+  .service-card img {
+    /* height: 25%;
+    border: solid rgb(240, 226, 207);
+    border-radius: 5px; */
+    height: 150px;
+    width: 90%;
+    object-fit: cover;
+    border-radius: 5px;
+  }
+
+  .cta-btn {
+    font-size: 0.85rem;
+    padding: 9px 14px;
+  }
+
+  #instructorimg {
+    height: 80px;
+    width: 80px;
+  }
+
+  .footer {
+    font-size: 0.85rem;
+    padding: 15px 5px;
+  }
+}

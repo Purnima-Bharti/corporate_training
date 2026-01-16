@@ -1,0 +1,192 @@
+/* .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: rgba(0,0,0,0.7);
+  color: #fff;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 25px;
+  background: #fff;
+  margin: 4px;
+  border-radius: 2px;
+}
+
+@media (max-width:768px){
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top:60px;
+    right:0;
+    background: rgba(0,0,0,0.8);
+    padding: 20px;
+  }
+  .nav-links.active {
+    display: flex;
+  }
+  .hamburger {
+    display: flex;
+  }
+} */
+
+
+/* Navbar.css */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 50px 15px 20px;
+  background: linear-gradient(90deg,white, #edeff2);
+  color: #1f0e0e;
+  font-family: "Poppins", sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo Style */
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.logo-highlight {
+  color: #00d4ff;
+  background: linear-gradient(45deg, #ff00f7, #0974f7);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Nav links container */
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #100d0d;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.3s ease, transform 0.2s ease;
+  position: relative;
+}
+
+/* Hover effect: underline grows smoothly */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background: #00ffa1;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #00d4ff;
+  transform: scale(1.05);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Hamburger icon */
+.hamburger {
+  display: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+    color: rgb(16, 13, 24);
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 2000;
+  }
+
+  .navbar {
+  display: flex;
+  align-items: center;
+  /* justify-content: space-between; */
+  padding: 14px 15px;
+  background: linear-gradient(90deg, white, #edeff2);
+  color: #1f0e0e;
+  font-family: "Poppins", sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+  
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%; /* hide initially */
+    height: 100vh;
+    width: 45%; /* smaller width for better look */
+    background: linear-gradient(135deg, white, white);
+    flex-direction: column;
+    align-items: flex-start; /* align links to left */
+    padding: 60px 10px; /* space from top + sides */
+    gap: 20px; /* space between links */
+    transition: right 0.4s ease;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.3);
+    z-index: 1500;
+  }
+
+  .nav-links.active {
+    left: 0; /* slide in */
+  }
+
+  .nav-links a {
+    font-size: 13px;
+    width: 80%; /* make links take full width */
+    padding: 10px 0;
+    text-align: left; /* align text left */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2); /* optional separator */
+    color: #120202;
+  }
+
+  .nav-links a:hover {
+    color: #554ee2;
+    transform: scale(1.05);
+  }
+}
